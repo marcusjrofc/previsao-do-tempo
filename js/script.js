@@ -30,7 +30,6 @@ async function buscarClima(lat, lon) {
     const Forecast_url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,relative_humidity_2m,apparent_temperature,weather_code,wind_speed_10m&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=auto&forecast_days=6`;
     const resposta = await fetch(Forecast_url);
     const dados = await resposta.json();
-
     return dados;
 }
 
