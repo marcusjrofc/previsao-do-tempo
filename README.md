@@ -2,7 +2,7 @@
 
 Aplicação web responsiva de previsão do tempo em tempo real, desenvolvida com **HTML5**, **CSS3**, **Bootstrap 5** e **JavaScript puro (Vanilla JS)**, consumindo as APIs gratuitas da **Open-Meteo**.
 
-> 🔗 **[Acesse o projeto online aqui](https://seu-link-aqui.com)**
+> 🔗 **[Acesse o projeto online aqui](https://previsao-do-tempo-pi-lyart.vercel.app/)**
 
 ---
 
